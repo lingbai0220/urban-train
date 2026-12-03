@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>衣选优品 · 智能客服</title>
+    <meta
+      name="description"
+      content="衣选优品服饰店智能客服：选款、尺码、发货与售后问题在线解答。"
+    />
+    <meta name="theme-color" content="#100e0c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="衣选优品 · 智能客服" />
+    <meta
+      property="og:description"
+      content="选款、尺码、发货与售后问题在线解答，实时信息明确引导转人工核实。"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23241d17'/%3E%3Cpath d='M16 10.5a2.6 2.6 0 1 1 2.6-2.6' fill='none' stroke='%23c3a06b' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M16 13 6.5 20.5h19z' fill='none' stroke='%23c3a06b' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+
+    <div class="edge" aria-hidden="true">
+      <span>Yixuan Atelier</span>
+      <i></i>
+      <span>Private Client Service</span>
+    </div>
+
+    <main class="concierge" aria-label="衣选优品智能客服对话">
+      <header class="head">
+        <div class="who">
+          <span class="mark" aria-hidden="true">衣</span>
+          <div class="who-copy">
+            <span class="brand">衣选优品</span>
+            <span class="status"><i class="live" aria-hidden="true"></i>小衣 · <span id="agentMode">智能客服在线</span></span>
+          </div>
+        </div>
+        <div class="head-actions">
+          <button class="ghost-btn" type="button" data-action="handoff">
+            <svg class="icon" aria-hidden="true"><use href="#i-headset" /></svg>
+            人工客服
+          </button>
+          <span class="vline" aria-hidden="true"></span>
+          <button class="icon-btn" id="btnReset" type="button" aria-label="重新开始对话" title="重新开始对话">
+            <svg class="icon" aria-hidden="true"><use href="#i-reset" /></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="chat-log" id="chatLog" role="log" aria-live="polite" aria-label="对话内容"></div>
+
+      <div class="suggest" id="chatChips" aria-label="快捷提问"></div>
+
+      <form class="composer" id="composer" autocomplete="off">
+        <label class="sr-only" for="chatInput">输入您的问题</label>
+        <input
+          id="chatInput"
+          name="q"
+          type="text"
+          maxlength="200"
+          placeholder="请输入您的问题…"
+        />
+        <button class="send" type="submit" aria-label="发送">
+          <svg class="icon" aria-hidden="true"><use href="#i-up" /></svg>
+        </button>
+      </form>
+
+      <p class="note-line">回答来自店铺知识库 · 实时信息请以平台页面或人工客服为准</p>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5" /><path d="m6 11 6-6 6 6" /></symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9" /><path d="M20 4v5h-5" /></symbol>
+      <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2" /><rect x="2.6" y="13.2" width="4.2" height="6.2" rx="2.1" /><rect x="17.2" y="13.2" width="4.2" height="6.2" rx="2.1" /><path d="M19.3 19.4a3.4 3.4 0 0 1-3.4 2.9h-2.4" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4H6.5A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9" /></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8" /><path d="M12 11.2v5" /><path d="M12 7.7h.01" /></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5c.7 3.9 2.6 5.8 6.5 6.5-3.9.7-5.8 2.6-6.5 6.5-.7-3.9-2.6-5.8-6.5-6.5 3.9-.7 5.8-2.6 6.5-6.5Z" /></symbol>
+    </svg>
+
+    <script src="assets/js/knowledge.js"></script>
+    <script src="assets/js/engine.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
